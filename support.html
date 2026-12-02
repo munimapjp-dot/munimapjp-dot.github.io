@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>サポート・出典表記 - MuniMapJP</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; line-height: 1.7; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #1d1d1f; }
+    h1 { font-size: 1.6rem; border-bottom: 1px solid #d2d2d7; padding-bottom: 8px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; }
+    .note { background: #f5f5f7; padding: 12px 16px; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <h1>MuniMapJP サポートページ</h1>
+
+  <h2>よくある質問</h2>
+  <ul>
+    <li><strong>バックグラウンドで通知が来ない場合</strong>：iOSの「設定」＞「MuniMapJP」＞「位置情報」が「常に」になっていること、および「通知」が許可されていることをご確認ください。</li>
+    <li><strong>バッテリー消費を抑えたい場合</strong>：モニタータブのトラッキングモードを「省電力（バックグラウンド稼働）」に切り替えてご利用ください。</li>
+    <li><strong>機種変更時のデータ移行</strong>：「設定」タブの「訪問データをJSON書き出し」からバックアップを保存し、新しい端末の「JSONバックアップから復元」から読み込めます。</li>
+    <li><strong>地図上の境界線がずれて見える場合</strong>：データ軽量化処理や測位誤差、海岸線・埋立地・過去時代データの復元精度等により、背景地図や実際の境界と数m〜数十mほどずれる場合があります。</li>
+  </ul>
+
+  <h2>データの出典・ライセンス表記</h2>
+  <ul>
+    <li><strong>現行の市区町村境</strong>　国土交通省「<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html">国土数値情報（行政区域データ N03-20260101、2026年1月1日時点）</a>」（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>）をもとに、MuniMapJPが境界を簡略化し、SQLiteに変換しました。</li>
+    <li><strong>旧時代の市区町村境</strong>　<a href="https://geoshape.ex.nii.ac.jp/city/">『歴史的行政区域データセットβ版』（CODH作成）</a> doi:10.20676/00000447（<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>）。1920年・1950年・1995年の境界をMuniMapJPが簡略化し、SQLiteに変換しました。原典の国土交通省「<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-v2_2.html">国土数値情報（行政区域データ）</a>」には、同データの利用条件が適用されます。</li>
+    <li><strong>都道府県の概観図</strong>　出典：国土地理院「<a href="https://www.gsi.go.jp/kankyochiri/gm_jpn.html">地球地図日本</a>」（© 国土地理院）。<a href="https://github.com/dataofjapan/land#readme">dataofjapan/land</a> がGeoJSONに変換した <code>japan.geojson</code> をもとに、MuniMapJPが境界の簡略化と小ポリゴンの除外を行い、SQLiteに変換しました（<a href="https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html">国土地理院コンテンツ利用規約（PDL1.0／CC BY 4.0互換）</a>／<a href="https://www.gsi.go.jp/kankyochiri/gm_faq.html">地球地図FAQ</a>）。</li>
+    <li><strong>自治体コード・読み仮名の参照資料</strong>　総務省「<a href="https://www.soumu.go.jp/denshijiti/code.html">全国地方公共団体コード</a>」と改正一覧、<a href="https://geoshape.ex.nii.ac.jp/city/code/">Geoshapeの標準地域コード一覧</a>（CC BY 4.0、<a href="https://www.e-stat.go.jp/municipalities/cities">e-Stat「標準地域コード」</a>由来）、<a href="https://www.wikidata.org/wiki/Wikidata:Copyright">Wikidataの構造化データ</a>（CC0 1.0）、日本語版Wikipedia（<a href="https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ja">本文は原則 CC BY-SA 4.0</a>）を参照しています。読み仮名は正規化して収録しています。<a href="https://www.e-stat.go.jp/terms-of-use">e-Stat利用規約</a>。</li>
+    <li><strong>背景地図</strong>　MapKitを通じてAppleマップを表示しています。地図画面に表示される権利表記をご覧ください。</li>
+  </ul>
+
+  <h2>お問い合わせ・誤り報告窓口</h2>
+  <div class="note">
+    <p><strong>読み仮名・境界データの誤り報告：</strong><a href="https://docs.google.com/forms/d/e/1FAIpQLSdbsC3A94_6eKOvZeE9idAa0EreAZCfQQlYBcFzosY-6U9Jkg/viewform">Googleフォームから報告する</a></p>
+    <p><strong>その他のお問い合わせ：</strong><a href="mailto:munimapjp@gmail.com">munimapjp@gmail.com</a></p>
+    <p><a href="privacy-policy.html">プライバシーポリシーはこちら</a></p>
+  </div>
+</body>
+</html>
